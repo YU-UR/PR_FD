@@ -1,0 +1,1 @@
+K = 8, cumulative explained ratio = 98.11%

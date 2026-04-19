@@ -1,0 +1,353 @@
+[
+  {
+    "img": "\/data\/upload\/1\/20c55b7f-2018-07-04T12_04_20.904974.png",
+    "id": 1,
+    "kp-1": [
+      {
+        "x": 51.539905950375655,
+        "y": 23.334804569385966,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "nose"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 51.97320102231354,
+        "y": 21.990031724393972,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "left eye (inner)"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 52.198211953426544,
+        "y": 21.978492702285614,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "left eye"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 52.47514848402718,
+        "y": 21.920797591743817,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "left eye (outer)"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 51.15969996367418,
+        "y": 21.816946392768582,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "right eye (inner)"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 50.74429516777323,
+        "y": 21.816946392768582,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "right eye"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 50.31158183870975,
+        "y": 21.666939105359905,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "right eye (outer)"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 49.52404357981421,
+        "y": 21.724634215901702,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "left ear"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 53.513660473779545,
+        "y": 22.013109768610693,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "right ear"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 52.23282901975163,
+        "y": 23.84781428383987,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "mouth (left)"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 50.62313543563546,
+        "y": 23.778580151189715,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "mouth (right)"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 55.56079484475925,
+        "y": 24.528586950336013,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "left shoulder"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 47.107021721055226,
+        "y": 24.528586950336013,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "right shoulder"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 58.30827110996305,
+        "y": 34.86097632375204,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "left elbow"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 44.641337893308226,
+        "y": 34.673114698780836,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "right elbow"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 58.09692678187045,
+        "y": 40.68468669785925,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "left wrist"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 44.641337893308226,
+        "y": 41.905787260172055,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "right wrist"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 59.71723329724705,
+        "y": 45.19336569716806,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "left pinky"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 42.80968704983902,
+        "y": 45.569088947110465,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "right pinky"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 58.87185598487665,
+        "y": 44.91157325971126,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "left index"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 43.65506436220942,
+        "y": 45.756950572081664,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "right index"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 57.25154946950006,
+        "y": 44.441919197283255,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "left thumb"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 55.13810618857404,
+        "y": 41.62399482271525,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "left hip"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 46.89567739296263,
+        "y": 41.43613319774405,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "right hip"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 54.50407320429625,
+        "y": 52.80176150850168,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "left knee"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 49.00912067388864,
+        "y": 52.89569232098727,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "right knee"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 54.15183265747525,
+        "y": 60.034434069892896,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "left ankle"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 49.29091311134544,
+        "y": 60.22229569486408,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "right ankle"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 49.924946095623234,
+        "y": 60.785880569777696,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "right heel"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 54.22228076683945,
+        "y": 62.1948427570617,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "left foot index"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 49.15001689261704,
+        "y": 62.28877356954731,
+        "width": 0.33222591362126247,
+        "keypointlabels": [
+          "right foot index"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 45.75688073394495,
+        "y": 45.10703363914373,
+        "width": 0.22935779816513763,
+        "keypointlabels": [
+          "right thumb"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 71.67431192660551,
+        "y": 32.56880733944954,
+        "width": 0.22935779816513763,
+        "keypointlabels": [
+          "right index"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      },
+      {
+        "x": 54.93119266055045,
+        "y": 60.09174311926605,
+        "width": 0.22935779816513763,
+        "keypointlabels": [
+          "left heel"
+        ],
+        "original_width": 640,
+        "original_height": 480
+      }
+    ],
+    "annotator": 1,
+    "annotation_id": 1,
+    "created_at": "2026-02-19T03:55:06.281006Z",
+    "updated_at": "2026-02-19T07:14:58.337195Z",
+    "lead_time": 902.73
+  }
+]
